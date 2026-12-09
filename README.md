@@ -2,7 +2,7 @@
 
 Optical conversion formulas and reference calculations for filmmakers and photographers adapting full-frame lenses to crop-sensor cameras using focal reducers (Speed Boosters).
 
-👉 **Live Interactive Web Tool:** [Speed Booster Calculator](https://speedboostercalculator.com/)
+👉 **Live Interactive Web Tool:** [Speed Booster Calculator](https://speedboostercalculator.com/?utm_source=github&utm_medium=referral&utm_campaign=profile-links&utm_content=repo-readme)
 
 ## 🛠️ Core Calculators & Tools
 
@@ -55,5 +55,4 @@ For a deep dive into how these formulas are applied across different sensor size
 
 ---
 
-*Developed and maintained by [Th3_ahmad](https://github.com/th3ahmad) / [Speed Booster Calculator](https://speedboostercalculator.com/).*
-</content>
+*Developed and maintained by [Th3_ahmad](https://github.com/th3ahmad) / [Speed Booster Calculator](https://speedboostercalculator.com/?utm_source=github&utm_medium=referral&utm_campaign=profile-links&utm_content=repo-readme-footer).*
